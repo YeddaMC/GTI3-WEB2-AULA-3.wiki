@@ -2,7 +2,7 @@
 
 ###1. FUP que mostre “Olá, Mundo!” no navegador dentro de uma tag de título.
 
-https://github.com/YeddaMC/GTI3-WEB2-AULA-3/tree/main/exercicio-1
+https://github.com/YeddaMC/GTI3-WEB2-AULA-3/blob/main/exercicio-1/hello.php
 
 ###2. FUP com três declarações de variáveis contendo: (i) o primeiro nome de um funcionário, (ii) o sobrenome
 do funcionário, e (iii) o departamento que ele trabalha. Concatene (utilize interpolação) as variáveis para
