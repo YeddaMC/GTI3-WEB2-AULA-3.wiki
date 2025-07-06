@@ -9,6 +9,8 @@ do funcionário, e (iii) o departamento que ele trabalha. Concatene (utilize int
 formar um e-mail com o formato <primeiro_nome.sobrenome@ifpr.edu.br> e mostre o resultado em
 uma tag p> no navegador.
 
+
+
 https://github.com/YeddaMC/GTI3-WEB2-AULA-3/blob/main/exercicio%202/interpolarVariaveis.php
 
 
@@ -49,5 +51,7 @@ uma vez ao dia, e que elimina, a cada aplicação, 4 vezes mais pulgas que
 o eliminado na aplicação anterior.
 • Na primeira aplicação, tal antipulgas elimina apenas uma pulga.
 FUP para calcular o número de dias em que PHP estará livre das pulgas.
+
+https://github.com/YeddaMC/GTI3-WEB2-AULA-3/tree/main/exercicio%2011
 
 
