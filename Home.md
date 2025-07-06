@@ -32,6 +32,8 @@ do Fogo.
 FUP com os ingredientes da poção, verifique o modo de preparo e mostre uma mensagem informando se a
 poção foi criada com sucesso ou não.
 
+https://github.com/YeddaMC/GTI3-WEB2-AULA-3/blob/main/exercicio%2010/alquimista.php
+
 
 
 ###11. Seu cãozinho, chamado "Pitoco Hiperativo e Peludo (PHP)", andou brincando pelo quintal nos últimos
